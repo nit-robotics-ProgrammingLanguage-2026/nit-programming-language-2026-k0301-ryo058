@@ -1,14 +1,10 @@
+#include <stdio.h>
 int main()
 {
-    int number;
+    int a;
 
-    printf("整数を入力してください: ");
-    if (scanf("%d", &number) == 1) 
-    {
-        printf("入力された値は %d です。\n", number);
-    } else 
-    {
-        printf("正しく整数が入力されませんでした。\n");
-    }
+    scanf("%d", &a);
+    printf("%d\n", a);
+
     return 0;
 }
